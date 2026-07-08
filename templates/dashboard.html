@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 class="dashboard-title">📊 Admin Dashboard</h1>
+
+<div class="dashboard-grid">
+
+    <div class="card blue">
+        <h2>Total Students</h2>
+        <h1>{{ total_students }}</h1>
+    </div>
+
+    <div class="card green">
+        <h2>Average Marks</h2>
+        <h1>{{ average_marks }}</h1>
+    </div>
+
+    <div class="card orange">
+        <h2>Total Courses</h2>
+        <h1>{{ total_courses }}</h1>
+    </div>
+
+    <div class="card red">
+        <h2>Countries</h2>
+        <h1>{{ total_countries }}</h1>
+    </div>
+
+</div>
+
+<div style="text-align:center; margin-top:40px;">
+
+    <a href="/export_excel" class="btn submit-btn">
+        📥 Export Students to Excel
+    </a>
+
+</div>
+
+{% endblock %}

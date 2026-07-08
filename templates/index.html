@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <h1>Student Management System</h1>
+
+        <p>
+            Manage students professionally using Python, Flask and SQLite.
+            Add, Search, Update and Delete student records with ease.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="/add" class="btn">Add Student</a>
+
+            <a href="/view" class="btn btn-outline">View Students</a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img src="{{ url_for('static', filename='images/hero.png') }}">
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat-card">
+        <h2>1000+</h2>
+        <p>Students</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>50+</h2>
+        <p>Courses</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>100%</h2>
+        <p>Secure Data</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>24/7</h2>
+        <p>Availability</p>
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/student.png') }}">
+        <h2>Add Student</h2>
+        <p>Create new student records.</p>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/student.png') }}">
+        <h2>View Students</h2>
+        <p>Display every student in one place.</p>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/student.png') }}">
+        <h2>Search Student</h2>
+        <p>Find any student instantly.</p>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/student.png') }}">
+        <h2>Update Student</h2>
+        <p>Edit student details anytime.</p>
+    </div>
+
+</section>
+
+{% endblock %}

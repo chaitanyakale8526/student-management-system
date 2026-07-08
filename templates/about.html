@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="about-section">
+
+    <div class="about-text">
+
+        <h1>About Student Management System</h1>
+
+        <p>
+
+            Student Management System is a professional web application
+            developed by chaitanya kale.
+
+        </p>
+
+        <p>
+
+            It helps schools, colleges and institutes to manage student
+            records quickly and securely.
+
+        </p>
+
+    </div>
+
+    <div class="about-image">
+
+        <img src="{{ url_for('static', filename='images/banner.jpg') }}">
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="contact-section">
+
+    <div class="contact-box">
+
+        <h1>Contact Us</h1>
+
+        <form>
+
+            <div class="input-group">
+                <input type="text" placeholder="Full Name" required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" placeholder="Email Address" required>
+            </div>
+
+            <div class="input-group">
+                <input type="text" placeholder="Subject" required>
+            </div>
+
+            <div class="input-group">
+                <textarea placeholder="Your Message" required></textarea>
+            </div>
+
+            <button class="btn submit-btn">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+{% endblock %}
